@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Light This Nation | Next-Gen Industrial LED · Moksha Global</title>
+<meta name="description" content="Next-gen industrial LED, custom-built to your spec, factory-direct pricing, 5-year warranty. Light This Nation by Moksha Global." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --canvas: #FBF7F0;
+  --canvas-2: #FFFFFF;
+  --canvas-3: #F4EFE3;
+  --ink: #0F1419;
+  --ink-2: #4A5260;
+  --ink-3: #8B92A0;
+  --rule: rgba(15,20,25,0.08);
+  --rule-strong: rgba(15,20,25,0.16);
+  --shadow: 0 2px 4px rgba(15,20,25,0.04), 0 12px 32px rgba(15,20,25,0.06);
+  --shadow-sm: 0 1px 3px rgba(15,20,25,0.04);
+  --void: #0A0D12;
+  --temp: #FF9A2B;
+  --temp-soft: rgba(255,154,43,0.14);
+  --temp-ink: #C9651E;
+  --max: 1280px;
+  --pad: clamp(20px, 4.5vw, 72px);
+  --f-display: "Space Grotesk", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+*{box-sizing:border-box}html,body{margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--canvas);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.mono{font-family:var(--f-mono);font-size:.78em;letter-spacing:.02em}.ghost{color:var(--ink-3)}
+.link{color:var(--temp-ink);border-bottom:1px solid currentColor}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px var(--pad);background:rgba(251,247,240,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.brand{display:inline-flex;align-items:center;gap:12px;font-family:var(--f-display);font-weight:600}
+.brand-dot{width:14px;height:14px;border-radius:50%;background:var(--temp);box-shadow:0 0 22px var(--temp)}
+.brand-wm{display:flex;flex-direction:column;line-height:1.1}.brand-name{font-size:15px}.brand-sub{font-family:var(--f-mono);font-size:10px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.16em}
+.brand-flag{display:inline-flex;vertical-align:middle;margin-left:8px;width:18px;border-radius:2px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.brand-flag svg{width:100%;height:auto;display:block}
+.nav-links{display:flex;gap:28px;align-items:center;font-size:14px}.nav-links a{color:var(--ink-2);font-weight:500}.nav-links a:hover{color:var(--ink)}
+.nav-cta{color:white!important;background:var(--ink);padding:10px 20px;border-radius:8px;font-weight:500}.nav-cta:hover{background:var(--temp);color:var(--ink)!important}
+
+/* BANNER */
+.banner{position:relative;min-height:clamp(280px,42vw,520px);display:grid;place-items:center;text-align:center;overflow:hidden;padding:60px 24px 80px;background:linear-gradient(180deg,#1a2030 0%,#0c1018 60%,#06080d 100%)}
+.banner h2{font-family:var(--f-display);font-weight:700;font-size:clamp(48px,11vw,168px);line-height:.9;letter-spacing:-.04em;margin:0;color:rgba(220,225,235,.9);display:flex;flex-direction:column;align-items:center}
+.banner-flag-inline{width:.42em;height:.28em;border-radius:3px;overflow:hidden;display:inline-block;margin:0 .1em;vertical-align:middle}
+.banner-flag-inline svg{width:100%;height:100%;display:block}
+.banner-sub{margin:28px 0 0;color:rgba(255,255,255,.55);font-family:var(--f-mono);font-size:clamp(10px,1vw,13px);letter-spacing:.25em;text-transform:uppercase}
+
+/* HERO */
+.hero{padding:clamp(56px,9vw,130px) var(--pad);max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.eyebrow{font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-3);margin:0 0 28px;display:inline-flex;align-items:center;gap:10px}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--temp);box-shadow:0 0 12px var(--temp)}
+.hero h1{font-family:var(--f-display);font-weight:500;font-size:clamp(36px,6vw,84px);line-height:1;letter-spacing:-.03em;margin:0 0 32px}
+.hero h1 em{font-style:normal;color:var(--temp)}
+.lede{font-size:clamp(15px,1.25vw,18px);color:var(--ink-2);max-width:54ch;margin:0 0 40px;line-height:1.65}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 26px;border-radius:10px;font-family:var(--f-body);font-weight:500;font-size:15px;border:1px solid transparent;transition:transform .1s,background .2s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--ink);color:var(--canvas)}.btn-primary:hover{background:#1d242e;transform:translateY(-1px);box-shadow:0 12px 28px rgba(15,20,25,.2)}
+.btn-ghost{border-color:var(--rule-strong);color:var(--ink);background:transparent}.btn-ghost:hover{border-color:var(--ink);background:rgba(15,20,25,.04)}
+
+/* SECTIONS */
+.section{padding:clamp(80px,11vw,160px) var(--pad);max-width:var(--max);margin:0 auto}
+.section-alt{background:var(--canvas-3);max-width:100%;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.section-alt>*{max-width:var(--max);margin-left:auto;margin-right:auto}
+.section-head{margin-bottom:64px;max-width:800px}
+.section-head h2{font-family:var(--f-display);font-weight:500;font-size:clamp(30px,4.4vw,58px);letter-spacing:-.025em;line-height:1.05;margin:8px 0 20px}
+.section-lede{color:var(--ink-2);font-size:17px;margin:0;max-width:60ch;line-height:1.6}
+
+/* FILTER */
+.filterbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chip{background:var(--canvas-2);border:1px solid var(--rule-strong);color:var(--ink-2);padding:9px 16px;border-radius:999px;font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;transition:background .15s,color .15s}
+.chip:hover{color:var(--ink);border-color:var(--ink-2)}.chip.active{background:var(--ink);color:var(--canvas);border-color:var(--ink)}
+
+/* CATALOG CARDS */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{border:1px solid var(--rule);border-radius:16px;padding:0;background:var(--canvas-2);display:flex;flex-direction:column;transition:border-color .25s,box-shadow .25s,transform .18s;box-shadow:var(--shadow-sm);overflow:hidden;cursor:pointer}
+.card:hover{border-color:var(--rule-strong);box-shadow:var(--shadow);transform:translateY(-4px)}
+.card.hidden{display:none}
+.card-img-wrap{width:100%;aspect-ratio:16/10;overflow:hidden;background:#1a1d24;border-bottom:1px solid var(--rule)}
+.card-img-wrap img{width:100%;height:100%;object-fit:contain;padding:8px;transition:transform .4s}.card:hover .card-img-wrap img{transform:scale(1.05)}
+.card-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-sku{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;color:var(--ink-3);text-transform:uppercase;margin:0}
+.card h3{font-family:var(--f-display);font-weight:500;font-size:20px;margin:0;letter-spacing:-.015em}
+.card-job{color:var(--ink-2);font-size:13px;margin:0;line-height:1.5}
+.card-specs{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag{font-family:var(--f-mono);font-size:10px;padding:4px 8px;border:1px solid var(--rule);border-radius:6px;color:var(--ink-2);letter-spacing:.04em;background:var(--canvas)}
+.card-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:12px;border-top:1px solid var(--rule)}
+.card-price{font-family:var(--f-mono);font-size:19px;color:var(--ink)}.card-price .ghost{font-size:11px}
+.card-add{background:var(--ink);color:var(--canvas);border:1px solid var(--ink);padding:8px 14px;border-radius:8px;font-size:11px;font-family:var(--f-mono);letter-spacing:.1em;text-transform:uppercase;transition:background .15s,transform .1s}
+.card-add:hover{background:var(--temp);color:var(--ink);border-color:var(--temp);transform:translateY(-1px)}
+
+/* CUSTOMIZE BANNER */
+.customize-banner{text-align:center;padding:24px 28px;background:var(--canvas-3);border:2px dashed var(--temp);border-radius:14px;margin-top:40px}
+.customize-banner p{margin:0;color:var(--ink-2);font-size:16px;line-height:1.6}
+.customize-banner strong{color:var(--temp-ink)}
+
+/* MARQUEE */
+.proof{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--void);overflow:hidden;padding:18px 0}
+.marquee{overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:inline-flex;gap:40px;align-items:center;white-space:nowrap;animation:marquee 50s linear infinite;will-change:transform}
+.marquee-track .mono{font-size:11px;letter-spacing:.22em;color:rgba(255,255,255,.5)}
+.dot-sep{width:5px;height:5px;border-radius:50%;background:var(--temp);display:inline-block;opacity:.6}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* STATS */
+.stats{padding:clamp(60px,8vw,100px) var(--pad);max-width:var(--max);margin:0 auto}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1px solid var(--rule)}
+.stat{display:flex;flex-direction:column;gap:8px;padding:36px 28px 0;border-right:1px solid var(--rule)}
+.stat:last-child{border-right:none}
+.stat-num{font-family:var(--f-display);font-weight:500;font-size:clamp(40px,5vw,64px);letter-spacing:-.03em;color:var(--temp);line-height:1}
+.stat-u{font-family:var(--f-mono);color:var(--ink-2);font-size:16px}
+.stat-l{font-size:13px;color:var(--ink-2);margin-top:14px;max-width:24ch;line-height:1.45}
+
+/* SERIES */
+.series-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;border-top:1px solid var(--rule)}
+.series-card{padding:36px 32px 40px;border-bottom:1px solid var(--rule);border-right:1px solid var(--rule);transition:background .2s}
+.series-card:hover{background:rgba(255,255,255,.6)}.series-card:hover h3{color:var(--temp)}
+.series-num{color:var(--temp);font-family:var(--f-mono);font-size:12px;letter-spacing:.2em}
+.series-card h3{font-family:var(--f-display);font-weight:500;font-size:24px;margin:18px 0 12px;letter-spacing:-.015em;transition:color .2s}
+.series-card p{color:var(--ink-2);font-size:14px;line-height:1.55;margin:0 0 14px}.series-range{color:var(--ink-3);font-size:11px;letter-spacing:.12em;margin:0!important}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(40px,6vw,90px);align-items:start}
+.about-grid h2{font-family:var(--f-display);font-weight:500;font-size:clamp(28px,4vw,52px);letter-spacing:-.025em;line-height:1.05;margin:12px 0 0}
+.about-copy p{color:var(--ink-2);font-size:16px;line-height:1.7;margin:0 0 20px;max-width:56ch}
+
+/* WHY */
+.why-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}
+.why-list li{display:grid;grid-template-columns:80px 1fr;gap:32px;padding:36px 0;border-bottom:1px solid var(--rule);align-items:start}
+.why-num{color:var(--temp);font-family:var(--f-mono);font-size:14px;letter-spacing:.2em;padding-top:8px}
+.why-list h3{font-family:var(--f-display);font-weight:500;font-size:clamp(20px,2.4vw,28px);margin:0 0 10px;letter-spacing:-.02em}
+.why-list p{color:var(--ink-2);margin:0;max-width:60ch;line-height:1.6}
+
+/* STEPS */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:1px solid var(--rule)}
+.steps li{padding:36px 28px 40px;border-bottom:1px solid var(--rule);border-right:1px solid var(--rule)}.steps li:last-child{border-right:none}
+.step-num{color:var(--temp);font-family:var(--f-mono);font-size:11px;letter-spacing:.2em}
+.steps h3{font-family:var(--f-display);font-weight:500;font-size:20px;margin:16px 0 12px;letter-spacing:-.015em;line-height:1.2}
+.steps p{color:var(--ink-2);font-size:14px;line-height:1.55;margin:0}
+
+/* PROJECTS */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.project{border:1px solid var(--rule);border-radius:16px;padding:32px 28px;background:var(--canvas-2);display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow-sm);transition:transform .18s,box-shadow .18s}
+.project:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.project-tag{color:var(--temp);font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;margin:0}
+.project h3{font-family:var(--f-display);font-weight:500;font-size:22px;margin:4px 0 8px;line-height:1.2;letter-spacing:-.015em}
+.project>p:not(.project-tag){color:var(--ink-2);font-size:14px;line-height:1.55;margin:0 0 12px}
+.project-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:auto 0 0;padding-top:18px;border-top:1px solid var(--rule)}
+.project-stats dt{font-family:var(--f-mono);font-size:9px;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-3)}
+.project-stats dd{margin:0;font-family:var(--f-mono);font-size:18px;color:var(--temp)}
+
+/* QUOTES */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.quote{margin:0;padding:36px 30px;border:1px solid var(--rule);border-radius:16px;background:var(--canvas-2);display:flex;flex-direction:column;gap:24px;position:relative;box-shadow:var(--shadow-sm)}
+.quote::before{content:"\201C";position:absolute;top:12px;left:24px;font-size:80px;color:var(--temp);opacity:.2;line-height:1}
+.quote blockquote{margin:0;font-weight:300;font-size:clamp(17px,1.4vw,21px);line-height:1.5;font-style:italic}
+.quote figcaption{display:flex;flex-direction:column;gap:4px;margin-top:auto;padding-top:18px;border-top:1px solid var(--rule)}
+.q-name{font-family:var(--f-display);font-weight:500;font-size:15px}.q-role{color:var(--ink-3);font-family:var(--f-mono);font-size:11px;letter-spacing:.12em}
+
+/* FAQ */
+.faq{border-top:1px solid var(--rule);max-width:880px}
+.faq details{border-bottom:1px solid var(--rule);padding:24px 0}
+.faq summary{font-family:var(--f-display);font-weight:500;font-size:clamp(17px,1.6vw,22px);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;transition:color .2s}
+.faq summary:hover{color:var(--temp)}.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--f-mono);font-size:24px;color:var(--temp);font-weight:300;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--ink-2);font-size:15.5px;line-height:1.65;margin:16px 0 0;max-width:66ch}
+
+/* QUOTE FORM */
+.quote-form{display:grid;gap:22px;max-width:800px}
+.quote-form .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.quote-form label{display:flex;flex-direction:column;gap:10px;font-family:var(--f-mono);font-size:10px;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-3)}
+.quote-form .block{width:100%}
+.quote-form input,.quote-form select,.quote-form textarea{font-family:var(--f-body);font-size:15px;color:var(--ink);background:var(--canvas-2);border:1px solid var(--rule);border-radius:10px;padding:15px 18px;letter-spacing:normal;text-transform:none;transition:border-color .15s}
+.quote-form input:focus,.quote-form select:focus,.quote-form textarea:focus{outline:none;border-color:var(--temp);box-shadow:0 0 0 4px var(--temp-soft)}
+.quote-form textarea{resize:vertical;min-height:120px}.quote-form .btn{width:max-content;margin-top:6px}
+.form-note{color:var(--temp);margin:6px 0 0;font-family:var(--f-mono);font-size:13px}
+
+/* FOOTER */
+.foot{padding:80px var(--pad) 36px;border-top:1px solid rgba(255,255,255,.06);background:var(--void);color:rgba(255,255,255,.85)}
+.foot-cta{max-width:var(--max);margin:0 auto 60px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.08)}
+.foot-cta .eyebrow{color:rgba(255,255,255,.35)}.foot-cta h3{font-family:var(--f-display);font-weight:500;font-size:clamp(20px,2.4vw,28px);margin:8px 0 0;line-height:1.25;max-width:36ch;color:rgba(255,255,255,.9)}
+.news{display:flex;gap:10px}.news input{flex:1;padding:14px 18px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:rgba(255,255,255,.05);color:#fff;font-family:var(--f-body);font-size:15px}.news input::placeholder{color:rgba(255,255,255,.35)}.news input:focus{outline:none;border-color:var(--temp)}
+.news .btn{padding:14px 24px;background:var(--temp);color:var(--void);border-color:var(--temp)}.news .btn:hover{background:#ffb04d}
+.foot-grid{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.foot-brand .brand-name{color:rgba(255,255,255,.9)}.foot-brand .brand-sub{color:rgba(255,255,255,.35)}
+.foot-tag{color:rgba(255,255,255,.4);margin:0;max-width:32ch}
+.foot-grid p{margin:6px 0;font-size:14px;line-height:1.55;color:rgba(255,255,255,.6)}
+.foot-grid .ghost{color:rgba(255,255,255,.3)!important}
+.foot-grid .link{color:var(--temp);border-bottom-color:rgba(255,154,43,.3)}
+.foot-base{max-width:var(--max);margin:60px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);color:rgba(255,255,255,.25);font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+
+/* RESPONSIVE */
+@media(max-width:980px){.hero{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr 1fr}.foot-cta{grid-template-columns:1fr}.stat{border-right:none;border-bottom:1px solid var(--rule);padding-bottom:36px}.stat:last-child{border-bottom:none}}
+@media(max-width:720px){.nav-links a:not(.nav-cta){display:none}.quote-form .row{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.series-card,.steps li{border-right:none}.news{flex-direction:column}.news input,.news .btn{width:100%}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top">
+    <span class="brand-dot"></span>
+    <span class="brand-wm">
+      <span class="brand-name">Light This Nation<span class="brand-flag"><svg viewBox="0 0 38 20" xmlns="http://www.w3.org/2000/svg"><rect width="38" height="20" fill="#B22234"/><g fill="#fff"><rect y="1.54" width="38" height="1.54"/><rect y="4.62" width="38" height="1.54"/><rect y="7.69" width="38" height="1.54"/><rect y="10.77" width="38" height="1.54"/><rect y="13.85" width="38" height="1.54"/><rect y="16.92" width="38" height="1.54"/></g><rect width="15.2" height="10.77" fill="#3C3B6E"/></svg></span></span>
+      <span class="brand-sub">by Moksha Global</span>
+    </span>
+  </a>
+  <nav class="nav-links">
+    <a href="#series">Series</a>
+    <a href="#catalog">Catalog</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#quote">Quote</a>
+    <a href="#quote" class="nav-cta">Get Quote →</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- BANNER -->
+<section class="banner">
+  <h2>
+    <span>LIGHT</span>
+    <span>THIS</span>
+    <span><span class="banner-flag-inline"><svg viewBox="0 0 38 20" xmlns="http://www.w3.org/2000/svg"><rect width="38" height="20" fill="#B22234"/><g fill="#fff"><rect y="1.54" width="38" height="1.54"/><rect y="4.62" width="38" height="1.54"/><rect y="7.69" width="38" height="1.54"/><rect y="10.77" width="38" height="1.54"/><rect y="13.85" width="38" height="1.54"/><rect y="16.92" width="38" height="1.54"/></g><rect width="15.2" height="10.77" fill="#3C3B6E"/></svg></span>NATION.</span>
+  </h2>
+  <p class="banner-sub">NEXT-GEN INDUSTRIAL LED · CUSTOM-BUILT TO YOUR SPEC · LIGHTING AMERICA</p>
+</section>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div>
+    <p class="eyebrow"><span class="dot"></span> Factory-Direct · 170 lm/W · CRI 90+ · 5-Year Warranty</p>
+    <h1><em>We customize as needed.</em><br/>You tell us the building, we build the fixture.</h1>
+    <p class="lede">60+ LED fixtures across floods, streetlights, high bays, sport lights, and wall packs. Every SKU ships with Meanwell drivers and Bridgelux or Cree chips. Custom wattage, beam angle, color temperature, and optics on every order. Proudly shipped across the US and Canada in 10 to 15 business days.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#catalog">Browse all products ↓</a>
+      <a class="btn btn-ghost" href="#quote">Request custom quote →</a>
+    </div>
+  </div>
+  <div>
+    <div style="padding:36px;border-radius:16px;background:var(--canvas-2);border:1px solid var(--rule);box-shadow:var(--shadow-sm)">
+      <p class="eyebrow">Quick contact</p>
+      <p style="font-size:22px;font-family:var(--f-display);font-weight:500;margin:0 0 14px">Talk to a real person.</p>
+      <p style="margin:0 0 8px"><a class="link" href="tel:+15403979223" style="font-size:20px;font-weight:500">(540) 397-9223</a></p>
+      <p style="margin:0 0 4px"><a class="link" href="mailto:mokshaglobal.org@gmail.com">mokshaglobal.org@gmail.com</a></p>
+      <p class="mono ghost" style="margin:16px 0 0">Mon–Fri 7a–6p ET · Quote replies in 1 biz day</p>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<section class="proof">
+  <div class="marquee"><div class="marquee-track">
+    <span class="mono">CUSTOM-BUILT TO SPEC</span><span class="dot-sep"></span>
+    <span class="mono">MEANWELL DRIVERS</span><span class="dot-sep"></span>
+    <span class="mono">BRIDGELUX · CREE COB</span><span class="dot-sep"></span>
+    <span class="mono">WE CUSTOMIZE AS NEEDED</span><span class="dot-sep"></span>
+    <span class="mono">IP65 / IP66</span><span class="dot-sep"></span>
+    <span class="mono">100,000 HR L70</span><span class="dot-sep"></span>
+    <span class="mono">5-YR WARRANTY</span><span class="dot-sep"></span>
+    <span class="mono">SHIPS TO US &amp; CANADA</span><span class="dot-sep"></span>
+    <span class="mono">170 LM/W EFFICIENCY</span><span class="dot-sep"></span>
+    <span class="mono">CRI 90+</span><span class="dot-sep"></span>
+    <span class="mono">FACTORY-DIRECT PRICING</span><span class="dot-sep"></span>
+    <span class="mono">CUSTOM-BUILT TO SPEC</span><span class="dot-sep"></span>
+    <span class="mono">MEANWELL DRIVERS</span><span class="dot-sep"></span>
+    <span class="mono">BRIDGELUX · CREE COB</span><span class="dot-sep"></span>
+    <span class="mono">WE CUSTOMIZE AS NEEDED</span><span class="dot-sep"></span>
+    <span class="mono">IP65 / IP66</span><span class="dot-sep"></span>
+    <span class="mono">100,000 HR L70</span><span class="dot-sep"></span>
+    <span class="mono">5-YR WARRANTY</span><span class="dot-sep"></span>
+    <span class="mono">SHIPS TO US &amp; CANADA</span><span class="dot-sep"></span>
+    <span class="mono">170 LM/W EFFICIENCY</span><span class="dot-sep"></span>
+    <span class="mono">CRI 90+</span><span class="dot-sep"></span>
+    <span class="mono">FACTORY-DIRECT PRICING</span><span class="dot-sep"></span>
+  </div></div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stats-grid">
+    <div class="stat"><span class="stat-num">48</span><span class="stat-u">M</span><span class="stat-l">lumens shipped this year</span></div>
+    <div class="stat"><span class="stat-num">312</span><span class="stat-l">projects fulfilled across 38 states</span></div>
+    <div class="stat"><span class="stat-num">64</span><span class="stat-u">%</span><span class="stat-l">average energy cut vs metal halide</span></div>
+    <div class="stat"><span class="stat-num">100,000</span><span class="stat-u">h</span><span class="stat-l">L70 lifespan, every fixture</span></div>
+  </div>
+</section>
+
+<!-- SERIES -->
+<section class="section" id="series">
+  <header class="section-head">
+    <p class="eyebrow">The line</p>
+    <h2>Seven fixture families. Built to your spec.</h2>
+    <p class="section-lede">Every fixture ships with Meanwell drivers and Bridgelux or Cree chips. We customize wattage, beam angle, color temperature, and optics on every SKU.</p>
+  </header>
+  <div class="series-grid">
+    <article class="series-card"><span class="series-num mono">01</span><h3>COB Flood</h3><p>Single-source COB optics with stainless mounts. For stadiums, ports, and coastal sites.</p><p class="series-range mono">100W → 1000W · 170 lm/W</p></article>
+    <article class="series-card"><span class="series-num mono">02</span><h3>Modular SMD Flood</h3><p>3030 / 5050 SMD modules. Stack to any wattage; replace one module, not the fixture.</p><p class="series-range mono">50W → 2000W · 170 lm/W</p></article>
+    <article class="series-card"><span class="series-num mono">03</span><h3>Streetlights · VA / VB / VG</h3><p>Type II / III / IV optics for roadways. DALI, DMX, Zigbee, photocell options. Custom beam patterns.</p><p class="series-range mono">50W → 300W · 170 lm/W</p></article>
+    <article class="series-card"><span class="series-num mono">04</span><h3>Sport Lights</h3><p>HDTV-broadcast-rated, 0.2% flicker. Anti-glare guards. We configure to your field.</p><p class="series-range mono">500W → 1200W · HDTV-ready</p></article>
+    <article class="series-card"><span class="series-num mono">05</span><h3>UFO &amp; COB High Bay</h3><p>For 15–40ft warehouse ceilings. Motion-sensed dimming. Custom beam angles.</p><p class="series-range mono">100W → 480W · DLC Premium</p></article>
+    <article class="series-card"><span class="series-num mono">06</span><h3>Wall Pack &amp; Canopy</h3><p>Building perimeters, loading docks, fuel canopies. Photocell-ready. IK10 rated.</p><p class="series-range mono">30W → 200W</p></article>
+    <article class="series-card"><span class="series-num mono">07</span><h3>Specialty · Studio &amp; Decorative</h3><p>Photography lights, decorative wall lights, downlights, explosion-proof. Custom configs.</p><p class="series-range mono">10W → 200W · custom spec</p></article>
+  </div>
+</section>
+
+<!-- ========== CATALOG ========== -->
+<section class="section section-alt" id="catalog">
+  <header class="section-head">
+    <p class="eyebrow">Full catalog · 2025 release</p>
+    <h2>The catalog.</h2>
+    <p class="section-lede">Factory-direct pricing. <strong>We customize every fixture to your spec</strong>: wattage, beam angle, color temperature, optics, housing. Click any product to see full details.</p>
+    <div class="filterbar" role="tablist">
+      <button class="chip active" onclick="filterCards('all',this)">All</button>
+      <button class="chip" onclick="filterCards('flood-cob',this)">COB Flood</button>
+      <button class="chip" onclick="filterCards('flood-smd',this)">SMD Flood</button>
+      <button class="chip" onclick="filterCards('street',this)">Streetlight</button>
+      <button class="chip" onclick="filterCards('highbay',this)">High Bay</button>
+      <button class="chip" onclick="filterCards('wallpack',this)">Wall / Canopy</button>
+    </div>
+  </header>
+
+  <div class="cards" id="cards">
+
+    <!-- COB FLOOD (Page 01) -->
+    <article class="card" data-cat="flood-cob"><div class="card-img-wrap"><img src="products/LTN-product-01.jpg" alt="COB Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-FL-100W</p><h3>COB Flood 100W</h3><p class="card-job">Building facades, signage, mid-mast lots</p><div class="card-specs"><span class="tag">17,000 lm</span><span class="tag">170 lm/W</span><span class="tag">IP65</span><span class="tag">Bridgelux COB</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-cob"><div class="card-img-wrap"><img src="products/LTN-product-01.jpg" alt="COB Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-FL-200W</p><h3>COB Flood 200W</h3><p class="card-job">Sports courts, large parking lots</p><div class="card-specs"><span class="tag">34,000 lm</span><span class="tag">170 lm/W</span><span class="tag">IP65</span><span class="tag">60° beam</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-cob"><div class="card-img-wrap"><img src="products/LTN-product-01.jpg" alt="COB Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-FL-400W</p><h3>COB Flood 400W</h3><p class="card-job">Rail yards, shipyards, heavy industrial</p><div class="card-specs"><span class="tag">68,000 lm</span><span class="tag">170 lm/W</span><span class="tag">IP65</span><span class="tag">HDTV-ready</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-cob"><div class="card-img-wrap"><img src="products/LTN-product-01.jpg" alt="COB Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-FL-600W</p><h3>COB Flood 600W</h3><p class="card-job">Broadcast venues, deep-water ports</p><div class="card-specs"><span class="tag">102,000 lm</span><span class="tag">170 lm/W</span><span class="tag">IP65</span><span class="tag">316 SS bracket</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-cob"><div class="card-img-wrap"><img src="products/LTN-product-01.jpg" alt="COB Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-FL-1000W</p><h3>COB Flood 1000W</h3><p class="card-job">Stadium main banks, deep-water ports</p><div class="card-specs"><span class="tag">170,000 lm</span><span class="tag">170 lm/W</span><span class="tag">IP65</span><span class="tag">HDTV-ready</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <!-- SMD FLOOD (Pages 02, 04, 06) -->
+    <article class="card" data-cat="flood-smd"><div class="card-img-wrap"><img src="products/LTN-product-02.jpg" alt="SMD Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-SMD-FL-A100</p><h3>SMD Flood 100W</h3><p class="card-job">Wall-pack replacement, perimeter security</p><div class="card-specs"><span class="tag">17,000 lm</span><span class="tag">3030 SMD</span><span class="tag">IP65</span><span class="tag">Modular</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-smd"><div class="card-img-wrap"><img src="products/LTN-product-02.jpg" alt="SMD Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-SMD-FL-A300</p><h3>SMD Flood 300W</h3><p class="card-job">Loading docks, equipment yards</p><div class="card-specs"><span class="tag">51,000 lm</span><span class="tag">3030 SMD</span><span class="tag">IP65</span><span class="tag">Meanwell</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-smd"><div class="card-img-wrap"><img src="products/LTN-product-02.jpg" alt="SMD Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-SMD-FL-A600</p><h3>SMD Flood 600W</h3><p class="card-job">Large industrial, mining</p><div class="card-specs"><span class="tag">102,000 lm</span><span class="tag">3030 SMD</span><span class="tag">IP65</span><span class="tag">Modular</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-smd"><div class="card-img-wrap"><img src="products/LTN-product-02.jpg" alt="SMD Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-SMD-FL-A1000</p><h3>SMD Flood 1000W</h3><p class="card-job">Stadium lighting, large industrial</p><div class="card-specs"><span class="tag">170,000 lm</span><span class="tag">3030 SMD</span><span class="tag">IP65</span><span class="tag">Modular</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-smd"><div class="card-img-wrap"><img src="products/LTN-product-04.jpg" alt="SMD Pro Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-SMD-FL-500C</p><h3>SMD Pro Flood 500W</h3><p class="card-job">Pro stadiums, broadcast venues</p><div class="card-specs"><span class="tag">85,000 lm</span><span class="tag">5050 SMD</span><span class="tag">Anti-glare</span><span class="tag">0.2% flicker</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-smd"><div class="card-img-wrap"><img src="products/LTN-product-04.jpg" alt="SMD Pro Flood" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-SMD-FL-2000C</p><h3>SMD Pro Flood 2000W</h3><p class="card-job">Pro-stadium top tier, deep ports</p><div class="card-specs"><span class="tag">340,000 lm</span><span class="tag">5050 SMD</span><span class="tag">HDTV-ready</span><span class="tag">Light shield</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <!-- SPORT LIGHTS (Pages 14-15) -->
+    <article class="card" data-cat="flood-smd"><div class="card-img-wrap"><img src="products/LTN-product-14.jpg" alt="Sport Light" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-SPL-500W</p><h3>Sport Light 500W</h3><p class="card-job">Athletic fields, sports arenas</p><div class="card-specs"><span class="tag">85,000 lm</span><span class="tag">Anti-glare</span><span class="tag">IP65</span><span class="tag">20KV surge</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="flood-smd"><div class="card-img-wrap"><img src="products/LTN-product-15.jpg" alt="Sport Light" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-SPL-1200W</p><h3>Sport Light 1200W</h3><p class="card-job">Olympic-class stadiums, broadcast</p><div class="card-specs"><span class="tag">204,000 lm</span><span class="tag">HDTV-ready</span><span class="tag">IP65</span><span class="tag">ADC12 housing</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <!-- STREETLIGHTS (Pages 08, 09, 13) -->
+    <article class="card" data-cat="street"><div class="card-img-wrap"><img src="products/LTN-product-08.jpg" alt="Streetlight VA" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-ST100-VA</p><h3>Streetlight 100W · VA</h3><p class="card-job">Collectors, parking lots, dealerships</p><div class="card-specs"><span class="tag">17,000 lm</span><span class="tag">T2/T3/T4</span><span class="tag">DALI/DMX</span><span class="tag">Photocell</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="street"><div class="card-img-wrap"><img src="products/LTN-product-08.jpg" alt="Streetlight VA" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-ST200-VA</p><h3>Streetlight 200W · VA</h3><p class="card-job">Highway interchanges, freight yards</p><div class="card-specs"><span class="tag">34,000 lm</span><span class="tag">T2/T3/T4</span><span class="tag">PWM/DALI</span><span class="tag">Light sensor</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="street"><div class="card-img-wrap"><img src="products/LTN-product-09.jpg" alt="Streetlight VB" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-ST100-VB</p><h3>Streetlight 100W · VB</h3><p class="card-job">Collector roads, lots, campuses</p><div class="card-specs"><span class="tag">17,000 lm</span><span class="tag">3030 SMD</span><span class="tag">150x75°</span><span class="tag">DALI/DMX</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="street"><div class="card-img-wrap"><img src="products/LTN-product-09.jpg" alt="Streetlight VB" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-ST300-VB</p><h3>Streetlight 300W · VB</h3><p class="card-job">Highway interchanges, major arterials</p><div class="card-specs"><span class="tag">51,000 lm</span><span class="tag">3030 SMD</span><span class="tag">150x75°</span><span class="tag">DALI/DMX</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="street"><div class="card-img-wrap"><img src="products/LTN-product-13.jpg" alt="Streetlight VG" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-ST200-VG</p><h3>Streetlight 200W · VG</h3><p class="card-job">Arterials, industrial access roads</p><div class="card-specs"><span class="tag">34,000 lm</span><span class="tag">3050 SMD</span><span class="tag">T3/T4</span><span class="tag">Multi-mount</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="street"><div class="card-img-wrap"><img src="products/LTN-product-13.jpg" alt="Streetlight VG" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-ST300-VG</p><h3>Streetlight 300W · VG</h3><p class="card-job">Highway interchanges, freight yards</p><div class="card-specs"><span class="tag">51,000 lm</span><span class="tag">3050 SMD</span><span class="tag">T3/T4</span><span class="tag">DALI/DMX/Zigbee</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <!-- HIGH BAY (Pages 16-17) -->
+    <article class="card" data-cat="highbay"><div class="card-img-wrap"><img src="products/LTN-product-16.jpg" alt="UFO High Bay" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-HB-100W</p><h3>UFO High Bay 100W</h3><p class="card-job">Retail, light manufacturing, 15-25ft</p><div class="card-specs"><span class="tag">17,000 lm</span><span class="tag">60/90/120°</span><span class="tag">Flicker-free</span><span class="tag">120-347V</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="highbay"><div class="card-img-wrap"><img src="products/LTN-product-16.jpg" alt="UFO High Bay" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-HB-200W</p><h3>UFO High Bay 200W</h3><p class="card-job">Distribution centers, 25-40ft ceilings</p><div class="card-specs"><span class="tag">34,000 lm</span><span class="tag">60/90/120°</span><span class="tag">Motion-ready</span><span class="tag">CCT changeable</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="highbay"><div class="card-img-wrap"><img src="products/LTN-product-17.jpg" alt="COB High Bay" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-HBL-200</p><h3>COB High Bay 200W</h3><p class="card-job">Large warehouses, 25-35ft ceilings</p><div class="card-specs"><span class="tag">34,000 lm</span><span class="tag">Cree COB</span><span class="tag">IP67</span><span class="tag">Multi-angle</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="highbay"><div class="card-img-wrap"><img src="products/LTN-product-17.jpg" alt="COB High Bay" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-HBL-480</p><h3>COB High Bay 480W</h3><p class="card-job">Extreme height industrial, atriums</p><div class="card-specs"><span class="tag">81,600 lm</span><span class="tag">Cree COB</span><span class="tag">IP67</span><span class="tag">Hook mount</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <!-- WALL PACK (Page 19) -->
+    <article class="card" data-cat="wallpack"><div class="card-img-wrap"><img src="products/LTN-product-19.jpg" alt="Wall Pack" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-WP-80W</p><h3>Wall Pack 80W</h3><p class="card-job">Building perimeters, loading docks</p><div class="card-specs"><span class="tag">13,600 lm</span><span class="tag">3030 SMD</span><span class="tag">IP65</span><span class="tag">Photocell</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+    <article class="card" data-cat="wallpack"><div class="card-img-wrap"><img src="products/LTN-product-19.jpg" alt="Wall Pack" loading="lazy"/></div><div class="card-body"><p class="card-sku">LTN-WP-100W</p><h3>Wall Pack 100W</h3><p class="card-job">Large building perimeters, security</p><div class="card-specs"><span class="tag">17,000 lm</span><span class="tag">3030 SMD</span><span class="tag">IP65</span><span class="tag">Die-cast</span></div><div class="card-bottom"><a class="card-add" href="#quote">Get Quote</a></div></div></article>
+
+  </div>
+
+  <div class="customize-banner">
+    <p><strong>Don't see the exact spec you need?</strong> We customize wattage, beam angle, color temperature, optics, and housing on every fixture. <a class="link" href="#quote">Tell us what you need →</a></p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <header class="section-head">
+    <p class="eyebrow">In the field</p>
+    <h2>Where the light landed.</h2>
+  </header>
+  <div class="projects">
+    <article class="project"><p class="project-tag mono">PORT · COASTAL VA · 2024</p><h3>72 × LTN-FL-720W COB along container yard</h3><p>Replaced 1,000W metal halide. 64% energy reduction. 316 stainless mounts for salt exposure.</p><dl class="project-stats"><div><dt>Fixtures</dt><dd>72</dd></div><div><dt>Energy cut</dt><dd>64%</dd></div><div><dt>Payback</dt><dd>18 mo</dd></div></dl></article>
+    <article class="project"><p class="project-tag mono">DISTRIBUTION · INLAND NC · 2024</p><h3>180 × UFO High Bay across 240,000 sqft</h3><p>5000K cool white at 30ft mounting height. Motion-sensed dimming after 9pm.</p><dl class="project-stats"><div><dt>Fixtures</dt><dd>180</dd></div><div><dt>Sqft</dt><dd>240k</dd></div><div><dt>Energy cut</dt><dd>71%</dd></div></dl></article>
+    <article class="project"><p class="project-tag mono">MUNICIPAL · ROANOKE VA · 2025</p><h3>96 × LTN-ST200 streetlight retrofit</h3><p>Type III optics at 30ft poles. DLC-listed, met DOT requirements first submission.</p><dl class="project-stats"><div><dt>Poles</dt><dd>96</dd></div><div><dt>Energy cut</dt><dd>58%</dd></div><div><dt>Lifespan</dt><dd>100k h</dd></div></dl></article>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section section-alt" id="why">
+  <header class="section-head">
+    <p class="eyebrow">Why us</p>
+    <h2>Spec sheet, not sales sheet.</h2>
+  </header>
+  <ol class="why-list">
+    <li><span class="why-num mono">01</span><div><h3>Meanwell drivers, not no-name.</h3><p>The driver is what fails first in a cheap LED. Every fixture ships with sealed Meanwell drivers rated 100,000 hours.</p></div></li>
+    <li><span class="why-num mono">02</span><div><h3>6-series aluminum housing, anti-oxidation treated.</h3><p>Pure 6-series aluminum with oxidation treatment that survives coastal salt and chemical environments.</p></div></li>
+    <li><span class="why-num mono">03</span><div><h3>0.2% flicker rate. HDTV-broadcast-rated.</h3><p>Security cameras read plates. Stadium broadcasts look clean. Employees don't get headaches.</p></div></li>
+    <li><span class="why-num mono">04</span><div><h3>304 / 316 stainless mounts.</h3><p>Marine grade stainless for coastal projects. Your fixture will outlast the pole it's mounted on.</p></div></li>
+  </ol>
+</section>
+
+<!-- HOW WE WORK -->
+<section class="section" id="how">
+  <header class="section-head"><p class="eyebrow">How we work</p><h2>From spec to wired-up, in four moves.</h2></header>
+  <ol class="steps">
+    <li><span class="step-num mono">Step 01</span><h3>You send us the building.</h3><p>Photos, plans, or just a description. We don't need a stamped drawing to give you a number.</p></li>
+    <li><span class="step-num mono">Step 02</span><h3>We send back a quote &amp; photometric.</h3><p>One business day. SKU-level pricing, beam pattern, lumens-on-target.</p></li>
+    <li><span class="step-num mono">Step 03</span><h3>Ships in 10–15 days.</h3><p>Shipped direct to your jobsite anywhere in the US and Canada. Pallet, LTL, or liftgate.</p></li>
+    <li><span class="step-num mono">Step 04</span><h3>5-year warranty. We answer the phone.</h3><p>Something fails, call (540) 397-9223. We cross-ship a replacement.</p></li>
+  </ol>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section section-alt" id="words">
+  <header class="section-head"><p class="eyebrow">In their words</p><h2>What customers actually said.</h2></header>
+  <div class="quotes">
+    <figure class="quote"><blockquote>"This is the first time the spec sheet matched what showed up on the pallet."</blockquote><figcaption><span class="q-name">Marcus D.</span><span class="q-role">Facilities Director · 3PL warehouse · NC</span></figcaption></figure>
+    <figure class="quote"><blockquote>"The Light This Nation team had the IES files ready before I asked."</blockquote><figcaption><span class="q-name">Anika P.</span><span class="q-role">Public Works Engineer · Municipal · VA</span></figcaption></figure>
+    <figure class="quote"><blockquote>"Five years of utility savings paid for the retrofit twice over."</blockquote><figcaption><span class="q-name">Ron K.</span><span class="q-role">Operations Manager · Cold storage · TX</span></figcaption></figure>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="about-grid">
+    <div><p class="eyebrow">Who we are</p><h2>Moksha Global, lighting America's buildings.</h2></div>
+    <div class="about-copy">
+      <p>Light This Nation is a next-generation lighting brand built for one thing: getting better fixtures into American buildings at a fairer price. We started Moksha Global in Virginia after watching contractors get squeezed by old-line distributors.</p>
+      <p>We engineer our own fixtures and we customize as needed: wattage, beam, color temperature, optics. Then we ship factory-direct across the nation. Meanwell drivers. Bridgelux or Cree chips. Five-year warranty.</p>
+      <p>Call <a class="link" href="tel:+15403979223">(540) 397-9223</a> or email <a class="link" href="mailto:mokshaglobal.org@gmail.com">mokshaglobal.org@gmail.com</a>. Talk to a person, not a chatbot.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-alt" id="faq">
+  <header class="section-head"><p class="eyebrow">Common questions</p><h2>What people ask before they order.</h2></header>
+  <div class="faq">
+    <details><summary>Are these DLC and UL listed?</summary><p>Yes. Every fixture carries UL listing and most carry DLC Premium for rebate eligibility.</p></details>
+    <details><summary>What's the warranty?</summary><p>Five years on every fixture. If anything fails, we cross-ship a replacement at no cost.</p></details>
+    <details><summary>Do you customize fixtures?</summary><p>Yes, we customize wattage, beam angle, color temperature, optics, and housing on every order. Tell us what you need and we build it.</p></details>
+    <details><summary>Do you handle photometric / IES files?</summary><p>Yes. Every SKU has an IES file. For municipal or DOT submissions, we prepare the full package with the quote.</p></details>
+    <details><summary>How long does shipping take?</summary><p>We ship direct to your jobsite anywhere in the US and Canada. Delivery takes up to 15 business days.</p></details>
+    <details><summary>How is pricing handled?</summary><p>We always quote the best price for your project. Since every order is B2B and often customized, we provide tailored pricing based on your specific requirements, quantities, and specs. Submit a quote request and we'll get back to you within one business day.</p></details>
+  </div>
+</section>
+
+<!-- QUOTE FORM -->
+<section class="section" id="quote">
+  <header class="section-head">
+    <p class="eyebrow">Get a quote</p>
+    <h2>Send us your project. Quote in one business day.</h2>
+    <p class="section-lede">For bulk orders, custom specs, photometric requirements, or anything not in the catalog. This is the fastest path.</p>
+  </header>
+  <form class="quote-form" id="quoteForm" onsubmit="event.preventDefault();document.getElementById('formNote').hidden=false;document.getElementById('formNote').textContent='Quote request received! We will reply within one business day. You can also call (540) 397-9223 or email mokshaglobal.org@gmail.com.';this.reset()">
+    <div class="row">
+      <label><span>Your name</span><input required name="name" autocomplete="name" /></label>
+      <label><span>Company</span><input name="company" autocomplete="organization" /></label>
+    </div>
+    <div class="row">
+      <label><span>Email</span><input required type="email" name="email" autocomplete="email" /></label>
+      <label><span>Phone</span><input type="tel" name="phone" autocomplete="tel" /></label>
+    </div>
+    <label class="block"><span>Project type</span>
+      <select name="project"><option>Warehouse / industrial</option><option>Parking lot / outdoor</option><option>Streetlight / municipal</option><option>Stadium / sports</option><option>Port / coastal</option><option>Custom / other</option></select>
+    </label>
+    <label class="block"><span>What do you need? (fixtures, quantities, specs)</span>
+      <textarea name="notes" rows="5" placeholder="e.g. 40× COB Flood 300W 5000K 60° beam, mounting at 30ft, need by Aug 15. We also need custom beam angle for 3 fixtures."></textarea>
+    </label>
+    <button class="btn btn-primary" type="submit">Send quote request</button>
+    <p class="form-note" id="formNote" hidden></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-cta">
+    <div><p class="eyebrow">Stay specced</p><h3>New releases, project case studies, one email a quarter.</h3></div>
+    <form class="news" onsubmit="event.preventDefault();this.reset();alert('Subscribed!')"><input type="email" required placeholder="you@company.com" name="email" /><button class="btn" type="submit">Subscribe</button></form>
+  </div>
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <p class="brand"><span class="brand-dot"></span><span class="brand-wm"><span class="brand-name">Light This Nation</span><span class="brand-sub">by Moksha Global</span></span></p>
+      <p class="foot-tag">Next-gen commercial &amp; industrial LED. Built to spec. Lighting America.</p>
+    </div>
+    <div><p class="mono ghost">Contact</p><p><a class="link" href="mailto:mokshaglobal.org@gmail.com">mokshaglobal.org@gmail.com</a><br/><a class="link" href="tel:+15403979223">(540) 397-9223</a></p></div>
+    <div><p class="mono ghost">Hours</p><p>Mon–Fri, 7a–6p ET<br/>Quote replies in 1 biz day</p></div>
+    <div><p class="mono ghost">Certifications</p><p>UL · DLC Premium<br/>FCC · IP65/66 · RoHS</p></div>
+  </div>
+  <p class="foot-base">© 2025 Moksha Global · Light This Nation · USA</p>
+</footer>
+
+<script>
+function filterCards(cat, btn) {
+  document.querySelectorAll('.filterbar .chip').forEach(c => c.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.card').forEach(card => {
+    card.classList.toggle('hidden', cat !== 'all' && card.dataset.cat !== cat);
+  });
+}
+</script>
+</body>
+</html>
